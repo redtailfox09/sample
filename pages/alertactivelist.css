@@ -1,0 +1,209 @@
+/* ===============================
+   Alert List Layout
+=================================*/
+#alertlist-container {
+  width: 95%;
+  max-width: 1000px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.alertlist-title {
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* ===============================
+   Header Controls
+=================================*/
+.alertlist-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.alertlist-header-desc {
+  font-weight: 500;
+}
+
+.alertlist-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.alertlist-search {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  min-width: 180px;
+}
+
+.alertlist-download-btn {
+  padding: 6px 12px;
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.alertlist-download-btn:hover {
+  background-color: #096dd9;
+}
+
+.alertlist-sort label {
+  margin-right: 6px;
+  font-weight: 500;
+}
+
+.alertlist-sort-select {
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+/* ===============================
+   Filter Bar
+=================================*/
+#alertlist-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 15px 0;
+  padding: 8px 12px;
+  background-color: #f5f5f5;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.alertlist-status-item {
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.alertlist-status-item:hover {
+  opacity: 0.8;
+}
+
+.alertlist-status-item.active {
+  border: 2px solid #000;
+}
+
+/* Severity Colors */
+.alertlist-status-item.critical {
+  background-color: #ff4d4f;
+  color: #fff;
+}
+.alertlist-status-item.high {
+  background-color: #fa8c16;
+  color: #fff;
+}
+.alertlist-status-item.warning {
+  background-color: #ffec3d;
+  color: #222;
+}
+.alertlist-status-item.info {
+  background-color: #40a9ff;
+  color: #fff;
+}
+
+/* ===============================
+   Alert Cards
+=================================*/
+#alertlist-cards {
+  margin-top: 10px;
+}
+
+.alertlist-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px 15px;
+  margin-bottom: 12px;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: 0.2s;
+}
+
+.alertlist-card:hover {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.alertlist-card-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.alertlist-card-title {
+  font-weight: 600;
+}
+
+.alertlist-severity-tag {
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+/* Severity Tag Colors */
+.alertlist-severity-tag.critical {
+  background-color: #ff4d4f;
+  color: #fff;
+}
+.alertlist-severity-tag.high {
+  background-color: #fa8c16;
+  color: #fff;
+}
+.alertlist-severity-tag.warning {
+  background-color: #ffec3d;
+  color: #222;
+}
+.alertlist-severity-tag.info {
+  background-color: #40a9ff;
+  color: #fff;
+}
+
+.alertlist-field {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+/* Empty State */
+.alertlist-empty {
+  text-align: center;
+  color: #999;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+/* ===============================
+   Responsive
+=================================*/
+@media (max-width: 700px) {
+  .alertlist-card-header {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .alertlist-controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .alertlist-search,
+  .alertlist-sort-select,
+  .alertlist-download-btn {
+    width: 100%;
+  }
+}

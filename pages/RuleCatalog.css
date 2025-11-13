@@ -1,0 +1,155 @@
+/* ===== Rule Catalog Layout ===== */
+#rule-catalog-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== Header & Controls ===== */
+#catalog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+#catalog-title {
+  color: #222;
+  margin: 0;
+}
+
+#catalog-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#rule-search,
+#rule-category-filter,
+#refresh-button {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  transition: 0.2s;
+}
+
+#rule-search:focus,
+#rule-category-filter:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+#refresh-button {
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+}
+
+#refresh-button:hover {
+  background-color: #0056b3;
+}
+
+/* ===== States ===== */
+#loading-text,
+#error-text,
+#no-data-text {
+  text-align: center;
+  color: #777;
+  margin-top: 40px;
+}
+
+#error-text {
+  color: #d32f2f;
+}
+
+/* ===== Rule List ===== */
+#rule-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* ===== Card Styles ===== */
+.rule-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  width: 320px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rule-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.rule-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rule-card-title {
+  margin: 0;
+  color: #007bff;
+  font-size: 1.1rem;
+}
+
+.rule-card-severity {
+  background-color: #ffc107;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  color: #222;
+}
+
+.rule-card-body {
+  margin-top: 10px;
+}
+
+.rule-property {
+  font-size: 0.9rem;
+  color: #444;
+  margin: 4px 0;
+}
+
+/* ===== Buttons ===== */
+.rule-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.edit-rule-button,
+.delete-rule-button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.edit-rule-button {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.edit-rule-button:hover {
+  background-color: #e0a800;
+}
+
+.delete-rule-button {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.delete-rule-button:hover {
+  background-color: #b52a38;
+}

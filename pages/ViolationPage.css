@@ -1,0 +1,142 @@
+
+#violation-container {
+  padding: 1.5rem;
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  color: #333;
+}
+
+
+
+.violation-title {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.violation-subtitle {
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+
+.violation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  gap: 10px;
+}
+
+.violation-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.violation-search {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  min-width: 200px;
+}
+
+
+.violation-btn {
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  transition: background-color 0.2s ease;
+}
+
+.violation-btn-download {
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+.violation-btn-download:hover {
+  background-color: #ddd;
+}
+
+.violation-btn-sort {
+  background-color: #007bff;
+  color: white;
+}
+
+.violation-btn-sort:hover {
+  background-color: #0056b3;
+}
+
+.violation-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border: 1px solid #ddd;
+}
+
+.violation-table th,
+.violation-table td {
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.violation-table th {
+  background-color: #f4f4f4;
+  font-weight: 600;
+  color: #222;
+}
+
+
+.violation-status {
+  color: #007bff;
+  font-weight: 500;
+}
+
+.violation-severity {
+  font-weight: bold;
+}
+
+.violation-severity.critical {
+  color: #d32f2f;
+}
+.violation-severity.high {
+  color: #ff6f00;
+}
+.violation-severity.warning {
+  color: #ed6c02;
+}
+.violation-severity.info {
+  color: #0288d1;
+}
+
+.violation-empty {
+  text-align: center;
+  color: #999;
+  font-weight: 500;
+  padding: 1rem 0;
+}
+
+
+@media (max-width: 768px) {
+  .violation-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .violation-controls {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .violation-search,
+  .violation-btn {
+    width: 100%;
+  }
+}
